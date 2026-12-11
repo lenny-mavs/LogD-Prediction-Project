@@ -101,8 +101,8 @@ Residuals ($y - \hat{y}$) are approximately centered at zero, but show systemati
 
 1. **Clone the repository and install dependencies:**
    ```bash
-   git clone <your-repo-url>
-   cd <your-repo-folder>
+   git clone https://github.com/lenny-mavs/LogD-Prediction-Project
+   cd LogD-Prediction-Project
    pip install -r requirements.txt
 
 ---
