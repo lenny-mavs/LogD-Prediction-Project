@@ -13,6 +13,7 @@ We benchmarked a baseline **Linear Regression** model against a non-linear **XGB
 ## Dataset & Features
 
 The dataset is sourced from **MoleculeNet** (via `scikit-fingerprints`). It comprises **4,200 unique compounds** with experimental LogD values measured at pH 7.4.
+It can be found at https://huggingface.co/datasets/scikit-fingerprints/MoleculeNet_Lipophilicity
 
 ### Calculated RDKit Descriptors (9 Features)
 To represent structural properties, we extracted the following features:
