@@ -33,7 +33,7 @@ All preprocessing steps are implemented in `LogD_Prediction.ipynb`:
 
 ## Data Visualization
 
-To inspect feature separability prior to modeling, molecules were grouped into hydrophilic ($\text{LogD} < 2.0$, $n = 1,648$) and lipophilic ($\text{LogD} \ge 2.0$, $n = 2,551$) regimes using normalized histograms (`density=True`) with shared bins:
+To inspect feature separability prior to modeling, molecules were grouped into hydrophilic ($\text{LogD} < 2.0$, $n = 1,648$) and lipophilic ($\text{LogD} \ge 2.0$, $n = 2,551$) groups using normalized histograms (`density=True`) with shared bins:
 
 ![Normalized Feature Distributions](images/feature_distributions.png)
 
